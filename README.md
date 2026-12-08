@@ -1,10 +1,4 @@
 
-
-### 📝 File README.md hoàn chỉnh (đã có ảnh minh họa)
-
-Dưới đây là file README đã được cập nhật, tôi đã thêm phần **"Demo"** ở trên cùng để bạn chèn ảnh `anh_12.png` vào. Bạn chỉ cần copy toàn bộ nội dung này, dán vào file `README.md` của bạn là xong.
-
-```markdown
 # 📚 EduSmart - Hệ thống Quản lý Học tập Thông minh
 
 ![Demo Chatbot](anh12.png)
@@ -134,17 +128,3 @@ EduSmart sử dụng cơ chế **"Đọc thông minh"** cho file PDF:
 - Phân quyền rõ ràng: Admin, Teacher, Student.
 
 ---
-
-## ❓ Câu hỏi thường gặp (Troubleshooting)
-
-**1. Lỗi `503 Service Unavailable` khi hỏi đáp AI?**
-- Nguyên nhân: Chưa có tài liệu nào được index thành công (Vector Store bị rỗng).
-- Khắc phục: Kiểm tra log khởi động. Nếu file PDF là ảnh scan, hãy đảm bảo đã cài Tesseract và Poppler.
-
-**2. Lỗi `Unable to get page count. Is poppler installed and in PATH?`**
-- Nguyên nhân: Chưa cài đặt Poppler hoặc chưa thêm vào biến môi trường.
-- Khắc phục: Cài Poppler và thêm đường dẫn `bin` vào PATH, hoặc chỉ định trực tiếp qua biến `poppler_path` trong code.
-
-**3. Lỗi `TesseractNotFoundError`**
-- Nguyên nhân: Chưa cài Tesseract hoặc chưa chỉ định đường dẫn.
-- Khắc phục: Thêm dòng `pytesseract.pytesseract.tesseract_cmd = r'...\tesseract.exe'` vào đầu file `main.py`.
